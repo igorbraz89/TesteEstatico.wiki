@@ -1,14 +1,19 @@
-## JSHINT
 
-http://jshint.com/docs/
+## JSHINT
+"JSHint is a program that flags suspicious usage in programs written in JavaScript. The core project consists of a library itself as well as a CLI program distributed as a Node module."
+- http://jshint.com/docs/
 
 ## JSCS
-http://jscs.info/rules
+"JSCS is a code style linter and formatter for your style guide"
+- http://jscs.info/
+- http://jscs.info/rules
 
 ## NodeJs
-
-http://www.tutorialspoint.com/nodejs/
+"Node.js® is a JavaScript runtime built on Chrome's V8 JavaScript engine. Node.js uses an event-driven, non-blocking I/O model that makes it lightweight and efficient."
+- https://nodejs.org/en/
+- http://www.tutorialspoint.com/nodejs/
 
 ## Grunt
-
-http://gruntjs.com/getting-started
+"Gruntfile, a task runner can do most of that mundane work for you—and your team—with basically zero effort."
+- http://gruntjs.com/
+- http://gruntjs.com/getting-started
