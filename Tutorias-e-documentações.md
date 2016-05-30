@@ -13,6 +13,10 @@
 - https://nodejs.org/en/
 - http://www.tutorialspoint.com/nodejs/
 
+ou
+- Node.js para leigos - Instalação e configuração
+http://udgwebdev.com/node-js-para-leigos-instalacao-e-configuracao
+
 ## Grunt
 "Gruntfile, a task runner can do most of that mundane work for you—and your team—with basically zero effort."
 - http://gruntjs.com/
